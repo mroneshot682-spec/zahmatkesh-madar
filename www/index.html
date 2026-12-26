@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#8e3156">
+  <title>زحمت‌کش‌ترین مادر دنیا</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;
+      font-family:Tahoma,Arial,sans-serif;color:#54243a;
+      background:radial-gradient(circle at top,#fff4f7 0,#f8dce6 48%,#edc3d2 100%)}
+    .card{width:min(100%,440px);padding:30px 24px;border-radius:28px;text-align:center;
+      background:rgba(255,255,255,.88);box-shadow:0 18px 55px #8e315633;border:1px solid #fff}
+    .heart{font-size:52px;animation:pulse 1.5s infinite}
+    h1{font-size:27px;line-height:1.7;margin:12px 0;color:#8e3156}
+    .intro{font-size:17px;line-height:2;color:#70465a}
+    button{border:0;border-radius:16px;padding:15px 20px;width:100%;margin-top:18px;
+      background:linear-gradient(135deg,#a83f69,#7f294e);color:white;font-size:17px;
+      font-weight:bold;cursor:pointer;box-shadow:0 8px 18px #8e315633}
+    button:active{transform:scale(.98)}
+    #message{display:none;margin-top:22px;padding:18px;border-radius:18px;
+      background:#fff0f5;font-size:18px;line-height:2.1;animation:show .6s ease}
+    .signature{margin-top:20px;font-size:14px;color:#98677c}
+    @keyframes pulse{50%{transform:scale(1.12)}}
+    @keyframes show{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="heart">❤️</div>
+    <h1>زحمت‌کش‌ترین مادر دنیا</h1>
+    <p class="intro">بعضی آدم‌ها آن‌قدر با عشق و مهربانی برای خانواده‌شان زحمت می‌کشند که هیچ جمله‌ای برای تشکر از آن‌ها کافی نیست.</p>
+    <button id="reveal">یه حرف از ته دل دارم…</button>
+    <section id="message">
+      <strong>فکر کردی زحمت‌کش‌تر از سارا خادمی هست؟ ❤️</strong>
+      <p>سارا جان، شاید نتوانم تمام زحمت‌ها و مهربانی‌هایت را جبران کنم؛ اما می‌خواهم بدانی که بودنت، محبتت و تمام تلاش‌هایت ارزشمند است. ممنون برای همه‌چیز. دوستت دارم و همیشه قدردانت هستم. 🌷</p>
+    </section>
+    <div class="signature">با عشق و قدردانی 💗</div>
+  </main>
+  <script>
+    document.getElementById('reveal').addEventListener('click', function(){
+      document.getElementById('message').style.display='block';
+      this.textContent='این حرف همیشه از ته دل است ❤️';
+      this.disabled=true;
+    });
+  </script>
+</body>
+</html>
